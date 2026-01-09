@@ -1,0 +1,4 @@
+EventDrivenScoreSystem is a modern C++ project that implements 
+the Observer pattern using an event-based architecture, 
+weak ownership, and RAII subscriptions. It demonstrates clean separation of concerns, 
+safe lifetime management, and extensible game score notifications.
